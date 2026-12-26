@@ -9,6 +9,12 @@
       "title": "Open Data Commons Public Domain Dedication and License v1.0"
     }
   ],
+  "sources": [
+    {
+      "title": "DataHub, Core datasets (the list was compiled by the DataHub team in this repository)",
+      "path": "https://datahub.io/core"
+    }
+  ],
   "keywords": [
     "datasets",
     "registry",
