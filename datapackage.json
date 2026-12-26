@@ -1,15 +1,19 @@
 {
   "name": "registry",
-  "title": "Registry of Core Datasets",
-  "description": "Registry of published datasets in the Core Datasets Project",
+  "title": "Registry of Core Datasets, 2017 to 2018",
+  "description": "The first 74 datasets of DataHub's Core collection, as listed in 2017 and 2018. Kept for reference and no longer updated: Core now holds many more, all at datahub.io/core.",
   "licenses": [
     {
-      "id": "odc-pddl",
-      "path": "http://opendatacommons.org/licenses/pddl/",
+      "name": "ODC-PDDL-1.0",
+      "path": "https://opendatacommons.org/licenses/pddl/1-0/",
       "title": "Open Data Commons Public Domain Dedication and License v1.0"
     }
   ],
-  "keywords": [ "datasets", "registry", "catalog" ],
+  "keywords": [
+    "datasets",
+    "registry",
+    "catalog"
+  ],
   "version": "1.0",
   "resources": [
     {
@@ -41,7 +45,6 @@
             "name": "validated_metadata",
             "type": "string",
             "description": "Metadata validation status"
-            
           },
           {
             "name": "validated_data",

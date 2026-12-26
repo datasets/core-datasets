@@ -1,20 +1,10 @@
 <a className="gh-badge" href="https://datahub.io/core/core-datasets"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-Core data registry and tooling.
+The first 74 datasets of DataHub's Core collection, as listed in 2017 and 2018. Kept for reference and no longer updated: Core now holds many more, all at [datahub.io/core](https://datahub.io/core).
 
 ## Registry
 
-Registry is maintained as [Tabular Data Package][tdp] with list of datasets in core-list.csv.
-
-[tdp]: http://frictionlessdata.io/guides/tabular-data-package/
-
-To add a dataset add it to the `core-list.csv` - we recommend fork and pull.
-
-Discussion of proposals for new datasets and for incorporation of prepared datasets takes place in the [issues][].
-
-To **propose a new dataset for inclusion**, please create a [new issue](https://github.com/datasets/registry/issues/new).
-
-[issues]: https://github.com/datasets/registry/issues
+`core-list.csv` has one row per dataset: its name, its GitHub address, how often it was updated, and whether it passed the checks run at the time. To propose a dataset today, open an issue in the [Commons](https://github.com/datasets/commons/issues).
 
 ## Core Dataset Tools
 
