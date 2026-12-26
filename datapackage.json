@@ -1,5 +1,5 @@
 {
-  "name": "registry",
+  "name": "core-datasets",
   "title": "Registry of Core Datasets, 2017 to 2018",
   "description": "The first 74 datasets of DataHub's Core collection, as listed in 2017 and 2018. Kept for reference and no longer updated: Core now holds many more, all at datahub.io/core.",
   "licenses": [
